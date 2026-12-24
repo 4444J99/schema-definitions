@@ -15,7 +15,8 @@ categories:
       - 'refactor'
       - 'docs'
       - 'test'
-change-template: '- $TITLE @$AUTHOR (#$NUMBER)'
+change-template: '- $CHANGE_TITLE @$CHANGE_AUTHOR ($CHANGE_REFERENCE)'
+pr-template: '- $CHANGE_TITLE @$CHANGE_AUTHOR (#$PR_NUMBER)'
 change-title-escapes: '\<*_&'
 version-resolver:
   major:
